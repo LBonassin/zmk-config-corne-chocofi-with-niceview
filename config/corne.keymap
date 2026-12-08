@@ -234,12 +234,6 @@
             require-prior-idle-ms = <300>;
             layers = <3 4 5 0 1>;
         };
-
-        backspace {
-            bindings = <&kp BACKSPACE>;
-            key-positions = <34 9>;
-            layers = <0 1>;
-        };
     };
 
     behaviors {

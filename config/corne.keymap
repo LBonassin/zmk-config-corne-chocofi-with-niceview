@@ -341,6 +341,20 @@
             };
         };
 
+        ad_swap_n: ad_swap_bn {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&kp N>;
+
+            /* Swap behavior parameters */
+
+            the_swap {
+                trigger-keys = <J>;
+                bindings = <&kp U>;
+                max-prior-idle-ms = <200>;
+            };
+        };
+
         ad_swap_w: ad_swap_w {
             compatible = "zmk,behavior-adaptive-key";
             #binding-cells = <0>;
@@ -673,7 +687,7 @@
             label = "gaming";
             bindings = <
   &kp Q       &kp G  &kp D         &kp F            &kp V        &kp Z            &kp L                      &kp U           &kp O    &kp Y
-  &kp N       &kp S  &kp T         &kp H            &kp M        &as APOS         &kp R                      &kp E           &kp A    &kp I
+  &ad_swap_n       &kp S  &kp T         &kp H            &kp M        &as APOS         &kp R                      &kp E           &kp A    &kp I
   &ad_swap_b  &kp C  &ad_swap_p    &ad_swap_w       &kp K        &kp X            &ad_swap_j                 &ad_swap_comma  &as DOT  &as SLASH
                      &kp LEFT_ALT  &lt 3 BACKSPACE  &kp SPACE    &shift_capsword  &hold_layer_tap_magic 4 0  &kp DEL
             >;
@@ -683,7 +697,7 @@
             label = "copy";
             bindings = <
   &kp Q       &kp G  &kp D         &kp F            &kp V        &kp Z            &kp L                      &kp U           &kp O    &kp Y
-  &kp N       &kp S  &kp T         &kp H            &kp M        &as APOS         &kp R                      &kp E           &kp A    &kp I
+  &ad_swap_n       &kp S  &kp T         &kp H            &kp M        &as APOS         &kp R                      &kp E           &kp A    &kp I
   &ad_swap_b  &kp C  &ad_swap_p    &ad_swap_w       &kp K        &kp X            &ad_swap_j                 &ad_swap_comma  &as DOT  &as SLASH
                      &kp LEFT_ALT  &lt 3 BACKSPACE  &kp SPACE    &shift_capsword  &hold_layer_tap_magic 4 0  &kp DEL
             >;

@@ -318,6 +318,11 @@
                 trigger-keys = <R>;
                 bindings = <&kp L>;
             };
+
+            the_swap {
+                trigger-keys = <W>;
+                bindings = <&kp H>;
+            };
         };
 
         ad_swap_b: ad_swap_b {
@@ -443,25 +448,7 @@
             };
         };
 
-        ad_swap_j: ad_swap_j {
-            compatible = "zmk,behavior-adaptive-key";
-            #binding-cells = <0>;
-            bindings = <&kp J>;
-
-            /* Swap behavior parameters */
-
-            the_swap {
-                trigger-keys = <S>;
-                bindings = <&kp C>;
-                max-prior-idle-ms = <120>;
-            };
-
-            the_swap2 {
-                trigger-keys = <W>;
-                bindings = <&kp H>;
-                max-prior-idle-ms = <120>;
-            };
-        };k
+        
 
         ad_swap_g: ad_swap_g {
             compatible = "zmk,behavior-adaptive-key";

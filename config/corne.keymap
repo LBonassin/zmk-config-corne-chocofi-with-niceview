@@ -314,12 +314,12 @@
 
             /* Swap behavior parameters */
 
-            the_swap {
+            the_swap_l {
                 trigger-keys = <R>;
                 bindings = <&kp L>;
             };
 
-            the_swap {
+            the_swap_h {
                 trigger-keys = <W>;
                 bindings = <&kp H>;
             };

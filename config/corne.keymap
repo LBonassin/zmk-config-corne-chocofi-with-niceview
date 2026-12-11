@@ -317,11 +317,13 @@
             the_swap_l {
                 trigger-keys = <R>;
                 bindings = <&kp L>;
+                max-prior-idle-ms = <200>;
             };
 
             the_swap_h {
                 trigger-keys = <W>;
                 bindings = <&kp H>;
+                max-prior-idle-ms = <200>;
             };
         };
 

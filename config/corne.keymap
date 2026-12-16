@@ -331,6 +331,18 @@
                 bindings = <&kp S>;
                 max-prior-idle-ms = <400>;
             };
+
+            the_swap_c {
+                trigger-keys = <S>;
+                bindings = <&kp C>;
+                max-prior-idle-ms = <400>;
+            };
+
+            the_swap_s_after_g {
+                trigger-keys = <G>;
+                bindings = <&kp S>;
+                max-prior-idle-ms = <400>;
+            };
         };
 
         ad_swap_b: ad_swap_b {

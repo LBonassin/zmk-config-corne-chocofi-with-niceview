@@ -234,6 +234,14 @@
             require-prior-idle-ms = <300>;
             layers = <3 4 5 0 1>;
         };
+
+        right_win {
+            bindings = <&sk LEFT_WIN>;
+            key-positions = <17 16>;
+            timeout-ms = <17>;
+            require-prior-idle-ms = <300>;
+            layers = <3 4 5 0 1>;
+        };
     };
 
     behaviors {

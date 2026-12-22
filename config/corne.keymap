@@ -538,7 +538,7 @@
         hold_layer_tap_magic: hold_layer_tap_magic {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "hold-preferred";
+            flavor = "balanced";
             tapping-term-ms = <150>;
             bindings = <&mo>, <&magic>;
         };
